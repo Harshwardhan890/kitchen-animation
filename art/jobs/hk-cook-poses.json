@@ -1,0 +1,49 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-cook-poses",
+  "scenes": [
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: raising one hand beside his shoulder in a small, shy wave, slightly embarrassed warm smile, looking into the lens. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. ",
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: holding a copper mixing bowl against his chest with one arm and whisking with the other hand, looking down into the bowl, concentrating. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. ",
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: both hands clasped together at his chest, eyebrows raised, delighted open smile. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. ",
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: startled, eyes wide, eyebrows high, mouth slightly open, both hands half raised, palms out. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. ",
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: both fists raised joyfully beside his head, eyes closed, laughing with relief. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. ",
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: nodding off on his feet: eyes fully closed, head tilted gently onto one shoulder, arms folded, peaceful. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. ",
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: looking down and slightly to his right with focused, gentle curiosity, chin lowered, one hand on his chin. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. ",
+   "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: chef's kiss: fingertips of one hand gathered at his lips, eyes closed, savouring. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. "
+  ],
+  "aspect_ratio": "3:4",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-cook-base/scene-01.png",
+    "name": "LUC"
+   }
+  ],
+  "scene_references": [
+   [
+    "LUC"
+   ],
+   [
+    "LUC"
+   ],
+   [
+    "LUC"
+   ],
+   [
+    "LUC"
+   ],
+   [
+    "LUC"
+   ],
+   [
+    "LUC"
+   ],
+   [
+    "LUC"
+   ],
+   [
+    "LUC"
+   ]
+  ]
+ }
+}

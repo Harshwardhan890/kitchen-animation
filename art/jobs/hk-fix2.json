@@ -1,0 +1,33 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-fix2",
+  "aspect_ratio": "1:1",
+  "scenes": [
+   "Paneer butter masala stage 7: edit of the 'Paneer butter masala base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the smooth orange gravy is now lighter and creamy with a white swirl of fresh cream on the surface. Only smooth sauce and cream: absolutely NO cubes, NO chunks, NO paneer. No hands, no utensils, no text.",
+   "Burger stage 4: edit of the 'Burger base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the chicken patty has been flipped, showing an even golden brown crust, light and golden, not dark. No hands, no utensils, no text.",
+   "Burger stage 5: edit of the 'Burger base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the chicken patty is now cooked golden brown with one slice of yellow cheddar cheese melting and draping over it. No hands, no utensils, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-fix/scene-01.png",
+    "name": "Burger base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-3/scene-07.png",
+    "name": "Paneer butter masala base 5"
+   }
+  ],
+  "scene_references": [
+   [
+    "Paneer butter masala base 5"
+   ],
+   [
+    "Burger base 3"
+   ],
+   [
+    "Burger base 3"
+   ]
+  ]
+ }
+}

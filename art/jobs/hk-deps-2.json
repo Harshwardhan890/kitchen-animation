@@ -1,0 +1,97 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-deps-2",
+  "scenes": [
+   "Burger stage 4: edit of the 'burger base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the patty has been flipped, showing a deep brown caramelised crust. No hands, no utensils, no text.",
+   "Burger stage 5: edit of the 'burger base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the browned patty now has a slice of yellow cheddar cheese melting and draping over it. No hands, no utensils, no text.",
+   "Burger stage 7: edit of the 'burger base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same bottom bun with lettuce and tomato now also has the browned patty with melted cheddar and red onion rings and sauce on top, still open without a lid. No hands, no utensils, no text.",
+   "Burger stage 8: edit of the 'burger base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the complete tall burger: glossy sesame bun lid on top, sauce, onion, melted cheese, patty, tomato, lettuce, bottom bun. No hands, no utensils, no text.",
+   "Masala noodles stage 2: edit of the 'noodles base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the vegetables are now finely chopped into separate piles on the board: red onion, tomato, green capsicum, chilli. No hands, no utensils, no text.",
+   "Masala noodles stage 4: edit of the 'noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a thick glossy red-orange tomato and onion masala with capsicum pieces and oil at the edges. No hands, no utensils, no text.",
+   "Masala noodles stage 5: edit of the 'noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan is now full of bubbling orange-red spiced broth with bits of vegetable. No hands, no utensils, no text.",
+   "Masala noodles stage 6: edit of the 'noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: two square blocks of dry curly instant noodles sit half sunk in the bubbling orange-red broth. No hands, no utensils, no text.",
+   "Masala noodles stage 7: edit of the 'noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the noodles are now cooked: loose, curly, glossy and coated in thick orange masala with vegetables. No hands, no utensils, no text.",
+   "Chocolate lava cake stage 2: edit of the 'lavacake base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the chocolate and butter in the bowl are now completely melted into a smooth shining dark pool. No hands, no utensils, no text.",
+   "Chocolate lava cake stage 4: edit of the 'lavacake base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds dark glossy chocolate batter with a last pale streak of egg foam being folded in. No hands, no utensils, no text.",
+   "Chocolate lava cake stage 7: edit of the 'lavacake base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the cakes in the ramekins are now risen and domed above the rim, matte tops with a soft shiny centre. No hands, no utensils, no text.",
+   "Chocolate lava cake stage 9: edit of the 'lavacake base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same cake is now cut open at the front, with molten shining dark chocolate flowing out onto the plate. No hands, no utensils, no text."
+  ],
+  "aspect_ratio": "1:1",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-17.png",
+    "name": "burger base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-18.png",
+    "name": "burger base 6"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-19.png",
+    "name": "noodles base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-20.png",
+    "name": "noodles base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-22.png",
+    "name": "lavacake base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-23.png",
+    "name": "lavacake base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-25.png",
+    "name": "lavacake base 6"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-26.png",
+    "name": "lavacake base 8"
+   }
+  ],
+  "scene_references": [
+   [
+    "burger base 3"
+   ],
+   [
+    "burger base 3"
+   ],
+   [
+    "burger base 6"
+   ],
+   [
+    "burger base 6"
+   ],
+   [
+    "noodles base 1"
+   ],
+   [
+    "noodles base 3"
+   ],
+   [
+    "noodles base 3"
+   ],
+   [
+    "noodles base 3"
+   ],
+   [
+    "noodles base 3"
+   ],
+   [
+    "lavacake base 1"
+   ],
+   [
+    "lavacake base 3"
+   ],
+   [
+    "lavacake base 6"
+   ],
+   [
+    "lavacake base 8"
+   ]
+  ]
+ }
+}

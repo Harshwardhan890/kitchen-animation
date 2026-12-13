@@ -1,0 +1,77 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-studio",
+  "aspect_ratio": "1:1",
+  "scenes": [
+   "White sauce pasta: take the stainless steel saucepan exactly as it is in the 'pasta-01' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text.",
+   "White sauce pasta: take the black non-stick frying pan exactly as it is in the 'pasta-08' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text.",
+   "Fried rice: take the black carbon steel wok exactly as it is in the 'friedrice-03' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text.",
+   "Pancakes: take the black non-stick frying pan exactly as it is in the 'pancakes-04' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text.",
+   "Burger: take the black cast iron skillet exactly as it is in the 'burger-03' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text.",
+   "Vegetable sandwich: take the wooden chopping board with two slices of white bread exactly as it is in the 'sandwich-03' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text.",
+   "Chocolate lava cake: take the steel saucepan with the cream bowl resting on top exactly as it is in the 'lavacake-01' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text.",
+   "Paneer butter masala: take the wooden chopping board with paneer cubes exactly as it is in the 'paneer-02' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-01.png",
+    "name": "pasta-01"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-03.png",
+    "name": "pasta-08"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-13.png",
+    "name": "friedrice-03"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-10.png",
+    "name": "pancakes-04"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-fix/scene-01.png",
+    "name": "burger-03"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-28.png",
+    "name": "sandwich-03"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-22.png",
+    "name": "lavacake-01"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-3/scene-05.png",
+    "name": "paneer-02"
+   }
+  ],
+  "scene_references": [
+   [
+    "pasta-01"
+   ],
+   [
+    "pasta-08"
+   ],
+   [
+    "friedrice-03"
+   ],
+   [
+    "pancakes-04"
+   ],
+   [
+    "burger-03"
+   ],
+   [
+    "sandwich-03"
+   ],
+   [
+    "lavacake-01"
+   ],
+   [
+    "paneer-02"
+   ]
+  ]
+ }
+}

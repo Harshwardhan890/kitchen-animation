@@ -1,0 +1,173 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-keys",
+  "scenes": [
+   "White sauce pasta stage 1: a stainless steel saucepan two thirds full of clear still water. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "White sauce pasta stage 5: a round-cornered wooden chopping board in the centre with exactly three whole peeled garlic cloves on it. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "White sauce pasta stage 8: a wide dark non-stick frying pan with a large solid pat of yellow butter just starting to soften in the centre. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "White sauce pasta stage 15: a handmade cream ceramic plate holding a generous mound of creamy white sauce penne, no garnish. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Margherita pizza stage 1: a large cream ceramic mixing bowl with a mound of white flour and a well of foamy yeast water in the middle. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Margherita pizza stage 3: a lightly floured wooden surface with one smooth round ball of pizza dough in the centre. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Margherita pizza stage 7: a raw unbaked margherita pizza with pale dough, red sauce and white mozzarella on the rack. Placed in the centre of the OVEN reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Margherita pizza stage 9: a baked margherita pizza on a round wooden board, leopard-spotted crust, melted mozzarella, fresh green basil leaves and a shine of olive oil. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Pancakes stage 1: a large cream ceramic mixing bowl of dry white flour with a hollow in the middle. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Pancakes stage 4: a wide dark non-stick frying pan with one round pool of raw pale wet pancake batter in the centre. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Pancakes stage 7: a cream ceramic plate with a tall stack of five plain fluffy golden pancakes. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Fried rice stage 1: a wooden chopping board with one whole carrot, one whole green capsicum, a few green beans and two spring onions. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Fried rice stage 3: a round black carbon steel wok with a little hot shimmering oil and bits of garlic and ginger sizzling in the centre. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Fried rice stage 7: a handmade sage green ceramic bowl heaped with a neat dome of golden vegetable fried rice, no garnish. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Burger stage 1: a large cream ceramic mixing bowl with minced chicken, breadcrumbs, finely chopped onion and herbs, unmixed. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Burger stage 2: a wooden chopping board lined with baking paper holding four neat round raw chicken burger patties. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Burger stage 3: a wide black cast iron skillet with one thick raw pale burger patty in the centre, oil sizzling around it. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Burger stage 6: a small wooden board with the toasted bottom half of a burger bun topped with a green lettuce leaf and two tomato slices. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Masala noodles stage 1: a wooden chopping board with one whole red onion, two whole tomatoes, one green capsicum and two green chillies. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Masala noodles stage 3: a round hammered copper kadai pan with chopped onion turning golden in oil with cumin seeds. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Masala noodles stage 8: a deep tomato red ceramic bowl filled with glossy saucy masala noodles topped with fresh coriander and a lemon wedge. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Chocolate lava cake stage 1: a steel saucepan with a heatproof cream bowl sitting on top, holding chopped dark chocolate chunks and butter cubes. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Chocolate lava cake stage 3: a large cream ceramic mixing bowl holding thick pale yellow whisked egg and sugar foam with ribbon trails. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Chocolate lava cake stage 5: two small white ramekins side by side filled three quarters with dark glossy raw chocolate batter. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Chocolate lava cake stage 6: two small white ramekins side by side on the rack filled with flat wet dark chocolate batter. Placed in the centre of the OVEN reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Chocolate lava cake stage 8: a cream ceramic plate with one small round chocolate cake turned out in the centre, dusted with icing sugar, a raspberry beside it. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Vegetable sandwich stage 1: a wooden chopping board with one whole cucumber, one whole tomato, one red onion and one peeled boiled potato. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Vegetable sandwich stage 3: a wooden chopping board with two plain slices of white sandwich bread side by side. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Vegetable sandwich stage 6: a square black ridged grill pan with one closed pale untoasted vegetable sandwich in the centre. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Vegetable sandwich stage 8: a cream ceramic plate with the grilled vegetable sandwich cut into two triangles stacked to show colourful layers of cucumber, tomato, potato and green chutney, small bowl of ketchup beside. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Paneer butter masala stage 1: a wooden chopping board with one whole white block of paneer cheese. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Paneer butter masala stage 3: a round hammered copper kadai pan with melted butter, raw sliced onion, chopped fresh red tomatoes and whole cashews. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Paneer butter masala stage 9: a small hammered copper serving bowl of creamy orange paneer butter masala with paneer cubes, cream swirl and coriander, with folded butter naan beside it on a plate. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Brownies stage 1: a large cream ceramic mixing bowl with smooth shining melted dark chocolate and butter. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Brownies stage 4: a square metal baking tin lined with baking paper filled with smooth raw dark brownie batter. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Brownies stage 5: a square metal baking tin lined with paper on the rack filled with wet shiny raw brownie batter. Placed in the centre of the OVEN reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Brownies stage 8: a stack of three thick fudgy chocolate brownies on a cream ceramic plate, crackled tops, gooey centres with melting chocolate chunks. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+  ],
+  "aspect_ratio": "1:1",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-plates/scene-01.png",
+    "name": "COUNTER"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-plates/scene-02.png",
+    "name": "STOVE"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-plates/scene-03.png",
+    "name": "OVEN"
+   }
+  ],
+  "scene_references": [
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "OVEN"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "OVEN"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "STOVE"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "OVEN"
+   ],
+   [
+    "COUNTER"
+   ]
+  ]
+ }
+}

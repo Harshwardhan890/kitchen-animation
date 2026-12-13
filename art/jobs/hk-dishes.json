@@ -1,0 +1,93 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-dishes",
+  "aspect_ratio": "4:5",
+  "scenes": [
+   "Fine dining food photograph, vertical, moody and luxurious. White sauce pasta: creamy white sauce penne with parmesan snow, basil leaves and cracked pepper, a fork resting beside it. The exact same dish, garnish and plate as the 'White sauce pasta final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Margherita pizza: margherita pizza with charred blistered crust, melted mozzarella and basil, one slice being slightly pulled apart with cheese strings. The exact same dish, garnish and plate as the 'Margherita pizza final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Pancakes: tall fluffy pancake stack, butter melting, maple syrup running down, strawberries around. The exact same dish, garnish and plate as the 'Pancakes final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Fried rice: sage green bowl of golden vegetable fried rice with spring onion and sesame, chopsticks beside it. The exact same dish, garnish and plate as the 'Fried rice final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Burger: tall burger with glossy sesame bun, melted cheddar, browned patty, tomato, lettuce and red onion on a small wooden board. The exact same dish, garnish and plate as the 'Burger final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Masala noodles: deep tomato red bowl of glossy masala noodles with coriander and a lemon wedge. The exact same dish, garnish and plate as the 'Masala noodles final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Chocolate lava cake: small chocolate cake cut open with molten chocolate flowing over a cream plate, icing sugar and a raspberry. The exact same dish, garnish and plate as the 'Chocolate lava cake final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Vegetable sandwich: grilled vegetable sandwich triangles stacked to show cucumber, tomato, potato and green chutney, ketchup beside. The exact same dish, garnish and plate as the 'Vegetable sandwich final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Paneer butter masala: hammered copper bowl of creamy orange paneer butter masala with a cream swirl and coriander, butter naan beside it. The exact same dish, garnish and plate as the 'Paneer butter masala final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text.",
+   "Fine dining food photograph, vertical, moody and luxurious. Brownies: stack of three fudgy brownies with crackled tops and melting chocolate chunks on a cream plate. The exact same dish, garnish and plate as the 'Brownies final' reference image, but served on a dark polished black marble restaurant table with faint white veins. Low three-quarter angle, close, one warm directional key light from the left, deep soft shadows, glistening highlights, a wisp of steam where the food is hot, background falling into near black with a few out of focus amber and brass lights and a hint of bottle green tile. The whole dish is inside the frame, placed slightly below the centre, dark calm space above it. Photorealistic, 85mm lens. No hands, no people, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-0/scene-12.png",
+    "name": "White sauce pasta final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-08.png",
+    "name": "Margherita pizza final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-1/scene-10.png",
+    "name": "Pancakes final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-1/scene-15.png",
+    "name": "Fried rice final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-fix/scene-03.png",
+    "name": "Burger final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-21.png",
+    "name": "Masala noodles final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-2/scene-13.png",
+    "name": "Chocolate lava cake final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-30.png",
+    "name": "Vegetable sandwich final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-33.png",
+    "name": "Paneer butter masala final"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-37.png",
+    "name": "Brownies final"
+   }
+  ],
+  "scene_references": [
+   [
+    "White sauce pasta final"
+   ],
+   [
+    "Margherita pizza final"
+   ],
+   [
+    "Pancakes final"
+   ],
+   [
+    "Fried rice final"
+   ],
+   [
+    "Burger final"
+   ],
+   [
+    "Masala noodles final"
+   ],
+   [
+    "Chocolate lava cake final"
+   ],
+   [
+    "Vegetable sandwich final"
+   ],
+   [
+    "Paneer butter masala final"
+   ],
+   [
+    "Brownies final"
+   ]
+  ]
+ }
+}

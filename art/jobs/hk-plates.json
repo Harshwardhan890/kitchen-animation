@@ -1,0 +1,12 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-plates",
+  "scenes": [
+   "Empty set COUNTER: square image, high three-quarter camera looking down about 50 degrees onto a completely empty honey-coloured rustic wooden kitchen countertop filling most of the frame, a thin strip of softly blurred warm cream kitchen with copper pans at the very top edge, golden morning window light from the upper left, nothing on the counter, stylised photorealistic food-film look, no people, no text.",
+   "Empty set STOVE: square image, high three-quarter camera looking down about 50 degrees onto a vintage cream enamel stove top with one large black cast iron burner grate in the exact centre and a small blue gas flame, honey-coloured wood counter on either side, a thin strip of softly blurred warm kitchen at the very top edge, golden morning light from the upper left, no cookware on it, stylised photorealistic food-film look, no people, no text.",
+   "Empty set OVEN: square image, looking straight into a glowing open vintage oven, warm amber interior light, dark metal walls and one empty wire rack in the centre, cream enamel frame around it, stylised photorealistic food-film look, no people, no text."
+  ],
+  "aspect_ratio": "1:1"
+ }
+}

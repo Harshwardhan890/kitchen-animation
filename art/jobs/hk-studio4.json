@@ -1,0 +1,57 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-studio4",
+  "aspect_ratio": "1:1",
+  "scenes": [
+   "White sauce pasta: edit of the 'pasta-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the water is now at a rolling boil, many big bubbles breaking the surface. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "White sauce pasta: edit of the 'pasta-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the water is boiling and full of dry raw penne, pale yellow, hard and matte, partly sunk. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "White sauce pasta: edit of the 'pasta-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the penne is now cooked: swollen, soft, glossy and lighter in colour, in cloudy starchy simmering water. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Fried rice: edit of the 'friedrice-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the wok now holds bright colourful diced carrot, beans, capsicum and spring onion being stir-fried. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Fried rice: edit of the 'friedrice-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: a big mound of plain white cooked rice has been added on top of the colourful vegetables in the wok. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Fried rice: edit of the 'friedrice-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: everything is tossed together: golden soy-tinted fried rice evenly mixed with colourful diced vegetables. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Vegetable sandwich: edit of the 'sandwich-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: both bread slices are now spread edge to edge with bright green coriander chutney. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Vegetable sandwich: edit of the 'sandwich-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the left bread slice with green chutney now has layers of potato, cucumber, tomato and onion slices on it, the right slice has only chutney. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio3/scene-02.png",
+    "name": "friedrice-03"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio3/scene-01.png",
+    "name": "pasta-01"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio3/scene-03.png",
+    "name": "sandwich-03"
+   }
+  ],
+  "scene_references": [
+   [
+    "pasta-01"
+   ],
+   [
+    "pasta-01"
+   ],
+   [
+    "pasta-01"
+   ],
+   [
+    "friedrice-03"
+   ],
+   [
+    "friedrice-03"
+   ],
+   [
+    "friedrice-03"
+   ],
+   [
+    "sandwich-03"
+   ],
+   [
+    "sandwich-03"
+   ]
+  ]
+ }
+}

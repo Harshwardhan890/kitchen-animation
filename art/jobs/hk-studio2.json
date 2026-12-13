@@ -1,0 +1,89 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-studio2",
+  "aspect_ratio": "1:1",
+  "scenes": [
+   "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the butter has completely melted into a foaming golden pool with small bits of minced garlic sizzling in it. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the pan now holds a pale golden bubbling paste of flour cooked in butter with garlic bits. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the pan is now filled with thin runny white milk sauce, with a few swirls of paste not yet dissolved. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the pan now holds a thick glossy creamy white cheese sauce with soft folds and melted cheese. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: a heap of plain cooked penne sits in the middle on top of the thick creamy white sauce, not yet mixed. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the penne is completely coated in creamy white sauce, speckled with oregano and black pepper. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Pancakes: edit of the 'pancakes-04' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the one round pancake keeps exactly its size and position; its surface is now matte and covered in small open bubbles, edges set. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Pancakes: edit of the 'pancakes-04' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the one round pancake keeps exactly its size and position but is flipped, showing an even golden brown top, slightly puffed. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Burger: edit of the 'burger-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the CHICKEN patty has been flipped, showing an even light golden brown crust, not dark, not beef. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Burger: edit of the 'burger-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the CHICKEN patty is cooked light golden brown with one slice of yellow cheddar melting and draping over it, not dark, not beef. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Chocolate lava cake: edit of the 'lavacake-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the chocolate and butter in the bowl are now completely melted into a smooth shining dark pool. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Paneer butter masala: edit of the 'paneer-02' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: instead of cubes there is one whole uncut white block of paneer in the centre of the same board. The whole vessel and handle stay inside the frame. No hands, no utensils, no text.",
+   "Paneer butter masala: edit of the 'paneer-05' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the smooth orange gravy is now lighter and creamy with a white swirl of fresh cream on the surface. Only smooth sauce and cream: absolutely NO cubes, NO chunks, NO paneer. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-05.png",
+    "name": "burger-03"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-07.png",
+    "name": "lavacake-01"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-04.png",
+    "name": "pancakes-04"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-08.png",
+    "name": "paneer-02"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-3/scene-07.png",
+    "name": "paneer-05"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-02.png",
+    "name": "pasta-08"
+   }
+  ],
+  "scene_references": [
+   [
+    "pasta-08"
+   ],
+   [
+    "pasta-08"
+   ],
+   [
+    "pasta-08"
+   ],
+   [
+    "pasta-08"
+   ],
+   [
+    "pasta-08"
+   ],
+   [
+    "pasta-08"
+   ],
+   [
+    "pancakes-04"
+   ],
+   [
+    "pancakes-04"
+   ],
+   [
+    "burger-03"
+   ],
+   [
+    "burger-03"
+   ],
+   [
+    "lavacake-01"
+   ],
+   [
+    "paneer-02"
+   ],
+   [
+    "paneer-05"
+   ]
+  ]
+ }
+}

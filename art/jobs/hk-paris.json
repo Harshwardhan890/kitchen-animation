@@ -1,0 +1,11 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-paris",
+  "scenes": [
+   "Cinematic wide photograph-like film still of the kitchen of a small, legendary Paris restaurant at night, seen from the customer side of a long dark polished marble pass that fills the lower quarter of the frame. Straight-on symmetrical view. Deep bottle green tiles, aged brass rails, rows of gleaming copper pans, a black and brass French range with a low blue flame and faint steam, tall arched windows with warm city roofs and a deep blue night sky. Low key lighting, pools of amber light, rich deep shadows, shallow depth of field. Luxurious, calm, expensive. The centre is open and uncluttered. No people, no text, no signs.",
+   "Cinematic wide photograph-like film still of the kitchen of a small, legendary Paris restaurant at night, seen from the customer side of a long dark polished marble pass that fills the lower quarter of the frame. Three-quarter view, the windows on the left, the range on the right. Deep bottle green tiles, aged brass rails, rows of gleaming copper pans, a black and brass French range with a low blue flame and faint steam, tall arched windows with warm city roofs and a deep blue night sky. Low key lighting, pools of amber light, rich deep shadows, shallow depth of field. Luxurious, calm, expensive. The centre is open and uncluttered. No people, no text, no signs."
+  ],
+  "aspect_ratio": "16:9"
+ }
+}

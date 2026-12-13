@@ -1,0 +1,37 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-oven2",
+  "aspect_ratio": "16:9",
+  "scenes": [
+   "Margherita pizza: edit of the 'pizza-07' reference image. Keep the identical camera, framing, oven and light. The only change: the same pizza is now baked: puffed golden crust with charred blisters, mozzarella melted and bubbling. No hands, no text.",
+   "Chocolate lava cake: edit of the 'lavacake-06' reference image. Keep the identical camera, framing, oven and light. The only change: the cakes in the ramekins are now risen and domed above the rim, matte tops with a soft shiny centre. No hands, no text.",
+   "Brownies: edit of the 'brownies-05' reference image. Keep the identical camera, framing, oven and light. The only change: the brownies in the tin are now baked, set and slightly risen with a thin shiny crackled top. No hands, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-oven/scene-01.png",
+    "name": "pizza-07"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-oven/scene-02.png",
+    "name": "lavacake-06"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-oven/scene-03.png",
+    "name": "brownies-05"
+   }
+  ],
+  "scene_references": [
+   [
+    "pizza-07"
+   ],
+   [
+    "lavacake-06"
+   ],
+   [
+    "brownies-05"
+   ]
+  ]
+ }
+}

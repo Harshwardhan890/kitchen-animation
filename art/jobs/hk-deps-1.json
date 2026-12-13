@@ -1,0 +1,109 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-deps-1",
+  "scenes": [
+   "Margherita pizza stage 2: edit of the 'pizza base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds a big smooth puffy risen pizza dough, domed up to the rim. No hands, no utensils, no text.",
+   "Margherita pizza stage 4: edit of the 'pizza base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the dough is now stretched into a thin wide flat round pizza base with a raised edge, filling most of the frame. No hands, no utensils, no text.",
+   "Margherita pizza stage 5: edit of the 'pizza base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: a wide flat round raw pizza base covered with bright red crushed tomato sauce in a spiral, leaving the edge bare. No hands, no utensils, no text.",
+   "Margherita pizza stage 6: edit of the 'pizza base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: a wide flat round raw pizza base with red tomato sauce and torn pieces of fresh white mozzarella on top. No hands, no utensils, no text.",
+   "Margherita pizza stage 8: edit of the 'pizza base 7' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same pizza is now baked: puffed golden crust with charred blisters, mozzarella melted and bubbling. No hands, no utensils, no text.",
+   "Pancakes stage 2: edit of the 'pancakes base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl of flour now has milk poured in and two raw egg yolks and melted butter sitting on top, unmixed. No hands, no utensils, no text.",
+   "Pancakes stage 3: edit of the 'pancakes base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds thick pale yellow pancake batter, slightly lumpy, with a ribbon trail on the surface. No hands, no utensils, no text.",
+   "Pancakes stage 5: edit of the 'pancakes base 4' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pancake surface is now matte and covered in small open bubbles, edges set. No hands, no utensils, no text.",
+   "Pancakes stage 6: edit of the 'pancakes base 4' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pancake is flipped, showing an even deep golden brown top, puffed and thick. No hands, no utensils, no text.",
+   "Pancakes stage 8: edit of the 'pancakes base 7' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same pancake stack now has a melting pat of butter on top, maple syrup running down the sides and halved strawberries around. No hands, no utensils, no text.",
+   "Fried rice stage 2: edit of the 'friedrice base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the vegetables are now chopped into neat little piles on the board: orange carrot dice, green capsicum dice, cut beans, sliced spring onion. No hands, no utensils, no text.",
+   "Fried rice stage 4: edit of the 'friedrice base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the wok now holds bright colourful diced carrot, beans, capsicum and spring onion being stir-fried. No hands, no utensils, no text.",
+   "Fried rice stage 5: edit of the 'friedrice base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: a big mound of plain white cooked rice has been added on top of the colourful vegetables in the wok. No hands, no utensils, no text.",
+   "Fried rice stage 6: edit of the 'friedrice base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: everything is tossed together: golden soy-tinted fried rice evenly mixed with colourful diced vegetables. No hands, no utensils, no text.",
+   "Fried rice stage 8: edit of the 'friedrice base 7' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same bowl of fried rice now topped with fresh sliced spring onion greens and toasted sesame seeds, chopsticks resting beside it. No hands, no utensils, no text."
+  ],
+  "aspect_ratio": "1:1",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-05.png",
+    "name": "pizza base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-06.png",
+    "name": "pizza base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys2/scene-01.png",
+    "name": "pizza base 7"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-09.png",
+    "name": "pancakes base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-10.png",
+    "name": "pancakes base 4"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-11.png",
+    "name": "pancakes base 7"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys2/scene-02.png",
+    "name": "friedrice base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-13.png",
+    "name": "friedrice base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys2/scene-03.png",
+    "name": "friedrice base 7"
+   }
+  ],
+  "scene_references": [
+   [
+    "pizza base 1"
+   ],
+   [
+    "pizza base 3"
+   ],
+   [
+    "pizza base 3"
+   ],
+   [
+    "pizza base 3"
+   ],
+   [
+    "pizza base 7"
+   ],
+   [
+    "pancakes base 1"
+   ],
+   [
+    "pancakes base 1"
+   ],
+   [
+    "pancakes base 4"
+   ],
+   [
+    "pancakes base 4"
+   ],
+   [
+    "pancakes base 7"
+   ],
+   [
+    "friedrice base 1"
+   ],
+   [
+    "friedrice base 3"
+   ],
+   [
+    "friedrice base 3"
+   ],
+   [
+    "friedrice base 3"
+   ],
+   [
+    "friedrice base 7"
+   ]
+  ]
+ }
+}

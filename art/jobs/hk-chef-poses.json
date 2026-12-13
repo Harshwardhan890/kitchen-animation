@@ -1,0 +1,65 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-chef-poses",
+  "scenes": [
+   "Pinch waves hello: right arm raised high, open palm, big open happy smile, left hand on hip, front view. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch is cooking: holds a small copper saucepan in one hand and stirs it with a wooden spoon in the other, looking down into the pan with a focused happy smile. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch is excited: both fists clenched under the chin, sparkling wide eyes, huge open mouth grin, up on tiptoes. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch is surprised: eyes extra wide, eyebrows high, small round open mouth, both hands raised beside the cheeks, leaning back slightly. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch celebrates: jumping in the air, both arms thrown up, legs bent, eyes closed in joy, wide laughing mouth, chef hat bouncing. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch is asleep: sitting on the ground with legs out, head tilted to one side, eyes closed, tiny peaceful smile, hands folded on the belly, hat drooping. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch looks to the left side of the image: body front, head turned three quarters toward the left edge of the image, eyes looking left, curious smile. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch looks to the right side of the image: body front, head turned three quarters toward the right edge of the image, eyes looking right, curious smile. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch looks up: head tilted back, eyes looking up above, delighted slightly open mouth, hands clasped behind the back. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch looks down: head tilted down, eyes looking at something near the feet, hands on knees, bending slightly, interested. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch approves: right hand makes the chef's kiss gesture with fingertips at the lips, eyes closed, blissful smile. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text.",
+   "Pinch in pure side profile facing right, walking with a cheerful step, arms swinging. Same character, outfit, proportions and 3D render style as the Pinch reference. Full body in frame with margin. Flat pure chroma green #00FF00 background, no floor, no shadow, no text."
+  ],
+  "aspect_ratio": "3:4",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-chef-base/scene-01-v2.png",
+    "name": "Pinch"
+   }
+  ],
+  "scene_references": [
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ],
+   [
+    "Pinch"
+   ]
+  ]
+ }
+}

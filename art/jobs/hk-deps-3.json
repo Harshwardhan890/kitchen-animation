@@ -1,0 +1,101 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-deps-3",
+  "scenes": [
+   "Vegetable sandwich stage 2: edit of the 'sandwich base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the vegetables are now cut into thin round slices fanned out in neat rows on the board: cucumber, tomato, onion, potato. No hands, no utensils, no text.",
+   "Vegetable sandwich stage 4: edit of the 'sandwich base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: both bread slices are now spread edge to edge with bright green coriander chutney. No hands, no utensils, no text.",
+   "Vegetable sandwich stage 5: edit of the 'sandwich base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the left bread slice with green chutney now has layers of potato, cucumber, tomato and onion slices on it, the right slice has only chutney. No hands, no utensils, no text.",
+   "Vegetable sandwich stage 7: edit of the 'sandwich base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the sandwich in the grill pan is now toasted deep golden with dark grill marks. No hands, no utensils, no text.",
+   "Paneer butter masala stage 2: edit of the 'paneer base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the paneer is now cut into neat even white cubes on the board. No hands, no utensils, no text.",
+   "Paneer butter masala stage 4: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the onions and tomatoes are now cooked down soft, jammy and deep orange with cashews. No hands, no utensils, no text.",
+   "Paneer butter masala stage 5: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a perfectly smooth thick orange tomato gravy with small bubbles. No hands, no utensils, no text.",
+   "Paneer butter masala stage 6: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the gravy is now deeper red-orange and glossy with spices, with little pools of butter at the edges. No hands, no utensils, no text.",
+   "Paneer butter masala stage 7: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the gravy is now lighter and creamy with a swirl of white cream on the surface. No hands, no utensils, no text.",
+   "Paneer butter masala stage 8: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: white paneer cubes are now nestled in the creamy orange gravy, sprinkled with crushed fenugreek leaves. No hands, no utensils, no text.",
+   "Brownies stage 2: edit of the 'brownies base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl of melted chocolate now has sugar and two raw egg yolks on top, unmixed. No hands, no utensils, no text.",
+   "Brownies stage 3: edit of the 'brownies base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds very thick dark fudgy brownie batter with chocolate chunks. No hands, no utensils, no text.",
+   "Brownies stage 6: edit of the 'brownies base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the brownies in the tin are now baked, set and slightly risen with a thin shiny crackled top. No hands, no utensils, no text.",
+   "Brownies stage 7: edit of the 'brownies base 4' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the tin now holds the baked brownie slab with a thin shiny crackled top, cut into nine squares. No hands, no utensils, no text."
+  ],
+  "aspect_ratio": "1:1",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-27.png",
+    "name": "sandwich base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-28.png",
+    "name": "sandwich base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-29.png",
+    "name": "sandwich base 6"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-31.png",
+    "name": "paneer base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-32.png",
+    "name": "paneer base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-34.png",
+    "name": "brownies base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-36.png",
+    "name": "brownies base 5"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-35.png",
+    "name": "brownies base 4"
+   }
+  ],
+  "scene_references": [
+   [
+    "sandwich base 1"
+   ],
+   [
+    "sandwich base 3"
+   ],
+   [
+    "sandwich base 3"
+   ],
+   [
+    "sandwich base 6"
+   ],
+   [
+    "paneer base 1"
+   ],
+   [
+    "paneer base 3"
+   ],
+   [
+    "paneer base 3"
+   ],
+   [
+    "paneer base 3"
+   ],
+   [
+    "paneer base 3"
+   ],
+   [
+    "paneer base 3"
+   ],
+   [
+    "brownies base 1"
+   ],
+   [
+    "brownies base 1"
+   ],
+   [
+    "brownies base 5"
+   ],
+   [
+    "brownies base 4"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-oven3",
+  "aspect_ratio": "16:9",
+  "scenes": [
+   "Brownies: edit of the 'brownies-05' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the batter is now fully baked into a brownie slab: risen a little higher, matte and dry, lighter brown, with a thin papery crust broken by many clearly visible cracks. No wet or glossy batter anywhere. No hands, no utensils, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-oven/scene-03.png",
+    "name": "brownies-05"
+   }
+  ],
+  "scene_references": [
+   [
+    "brownies-05"
+   ]
+  ]
+ }
+}

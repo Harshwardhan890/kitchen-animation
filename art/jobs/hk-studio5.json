@@ -1,0 +1,21 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-studio5",
+  "aspect_ratio": "1:1",
+  "scenes": [
+   "Fried rice: edit of the 'friedrice-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the wok now holds only bright, crisp diced vegetables being stir-fried: orange carrot cubes, green beans, green capsicum squares and spring onion. Absolutely NO rice, no grains, no corn, no red pieces. No hands, no utensils, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio3/scene-02.png",
+    "name": "friedrice-03"
+   }
+  ],
+  "scene_references": [
+   [
+    "friedrice-03"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-deps-0",
+  "scenes": [
+   "White sauce pasta stage 2: edit of the 'pasta base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the water is now at a rolling boil, many big bubbles breaking the surface. No hands, no utensils, no text.",
+   "White sauce pasta stage 3: edit of the 'pasta base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the water is boiling and full of dry raw penne, pale yellow, hard and matte, partly sunk. No hands, no utensils, no text.",
+   "White sauce pasta stage 4: edit of the 'pasta base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the penne is now cooked: swollen, soft, glossy and lighter in colour, in cloudy starchy simmering water. No hands, no utensils, no text.",
+   "White sauce pasta stage 6: edit of the 'pasta base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the three garlic cloves are now cut into thin slices lying in the same place. No hands, no utensils, no text.",
+   "White sauce pasta stage 7: edit of the 'pasta base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the garlic is now very finely minced into a small neat heap in the centre of the board. No hands, no utensils, no text.",
+   "White sauce pasta stage 9: edit of the 'pasta base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the butter has completely melted into a foaming golden pool with small bits of minced garlic sizzling in it. No hands, no utensils, no text.",
+   "White sauce pasta stage 10: edit of the 'pasta base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a pale golden bubbling paste of flour cooked in butter with garlic bits. No hands, no utensils, no text.",
+   "White sauce pasta stage 11: edit of the 'pasta base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan is now filled with thin runny white milk sauce, with a few swirls of paste not yet dissolved. No hands, no utensils, no text.",
+   "White sauce pasta stage 12: edit of the 'pasta base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a thick glossy creamy white cheese sauce with soft folds and melted cheese. No hands, no utensils, no text.",
+   "White sauce pasta stage 13: edit of the 'pasta base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: a heap of plain cooked penne sits in the middle on top of the thick creamy white sauce, not yet mixed. No hands, no utensils, no text.",
+   "White sauce pasta stage 14: edit of the 'pasta base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the penne is completely coated in creamy white sauce, speckled with oregano and black pepper. No hands, no utensils, no text.",
+   "White sauce pasta stage 16: edit of the 'pasta base 15' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same plate of creamy penne now finished with a snowfall of grated parmesan, fresh basil leaves and cracked black pepper. No hands, no utensils, no text."
+  ],
+  "aspect_ratio": "1:1",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-01.png",
+    "name": "pasta base 1"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-02.png",
+    "name": "pasta base 5"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-03.png",
+    "name": "pasta base 8"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-04.png",
+    "name": "pasta base 15"
+   }
+  ],
+  "scene_references": [
+   [
+    "pasta base 1"
+   ],
+   [
+    "pasta base 1"
+   ],
+   [
+    "pasta base 1"
+   ],
+   [
+    "pasta base 5"
+   ],
+   [
+    "pasta base 5"
+   ],
+   [
+    "pasta base 8"
+   ],
+   [
+    "pasta base 8"
+   ],
+   [
+    "pasta base 8"
+   ],
+   [
+    "pasta base 8"
+   ],
+   [
+    "pasta base 8"
+   ],
+   [
+    "pasta base 8"
+   ],
+   [
+    "pasta base 15"
+   ]
+  ]
+ }
+}

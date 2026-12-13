@@ -1,0 +1,37 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-studio3",
+  "aspect_ratio": "1:1",
+  "scenes": [
+   "White sauce pasta: edit of the 'pasta-01' reference image: empty the saucepan of all pasta and fill it two thirds with clear, still, plain water. No pasta, no food. Everything else stays identical: same vessel, light, plain grey studio background. No hands, no utensils, no text.",
+   "Fried rice: edit of the 'friedrice-03' reference image: pull the camera back a little so the complete wooden handle, to its very end, is inside the frame with empty grey margin around it. Everything else stays identical: same vessel, light, plain grey studio background. No hands, no utensils, no text.",
+   "Vegetable sandwich: edit of the 'sandwich-03' reference image: replace both sandwiches with two plain, completely bare slices of white sandwich bread side by side: no lettuce, no vegetables, no spread. Pull the camera back a little so the whole board is inside the frame with empty grey margin around it. Everything else stays identical: same vessel, light, plain grey studio background. No hands, no utensils, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-01.png",
+    "name": "pasta-01"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-03.png",
+    "name": "friedrice-03"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-studio/scene-06.png",
+    "name": "sandwich-03"
+   }
+  ],
+  "scene_references": [
+   [
+    "pasta-01"
+   ],
+   [
+    "friedrice-03"
+   ],
+   [
+    "sandwich-03"
+   ]
+  ]
+ }
+}

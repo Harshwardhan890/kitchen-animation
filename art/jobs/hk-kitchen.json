@@ -1,0 +1,12 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-kitchen",
+  "scenes": [
+   "Wide cinematic interior of a magical cosy storybook kitchen, animated feature film quality 3D render. Eye level very low, as if a tiny character stood on the counter: a broad empty honey-coloured wooden countertop fills the whole lower third, completely clear in the centre. Behind, softly out of focus: tall arched window on the left pouring golden morning sunbeams with floating dust, hanging copper pans on a rail, shelves with ceramic plates and ingredient jars, cream plaster walls, herbs in pots, a small stove with a copper pot on the far right. Open calm wall area in the upper centre. Warm cream, butter yellow, tomato red and sage palette. No people, no text.",
+   "The same storybook kitchen at dusk, animated film 3D render: window now deep blue outside, warm lamps and candles glowing, copper pans glinting, empty wooden counter across the lower third, cosy and quiet, no people, no text.",
+   "Straight-on view of a long rustic wooden shelf on a cream plaster kitchen wall, animated film 3D render, with ceramic plates, spice jars, a copper kettle, trailing herbs and hanging ladles underneath, soft morning sun from the left, large calm empty plaster wall below, no people, no text."
+  ],
+  "aspect_ratio": "16:9"
+ }
+}

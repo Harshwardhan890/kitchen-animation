@@ -1,0 +1,1178 @@
+{
+ "chef/celebrate.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-cook-poses",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: both fists raised joyfully beside his head, eyes closed, laughing with relief. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. "
+ },
+ "chef/excited.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-cook-poses",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: both hands clasped together at his chest, eyebrows raised, delighted open smile. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. "
+ },
+ "chef/kiss.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-cook-poses",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: chef's kiss: fingertips of one hand gathered at his lips, eyes closed, savouring. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. "
+ },
+ "chef/sleep.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-cook-poses",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: nodding off on his feet: eyes fully closed, head tilted gently onto one shoulder, arms folded, peaceful. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. "
+ },
+ "chef/surprised.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-cook-poses",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: startled, eyes wide, eyebrows high, mouth slightly open, both hands half raised, palms out. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. "
+ },
+ "chef/wave.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-cook-poses",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Edit of the LUC reference image: the same original character, same face, hair, stubble, ivory jacket with navy piping, bordeaux neckerchief, navy apron, same render style and light. Keep the identical camera, scale, crop and torso position, hips at the bottom edge, head the same size. Only pose and expression change: raising one hand beside his shoulder in a small, shy wave, slightly embarrassed warm smile, looking into the lens. Both arms fully inside the frame. Plain flat pure chroma green #00FF00 background, evenly lit, no shadow on it, no props, no text. "
+ },
+ "cook/brownies-01.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 34,
+  "source": "scene-34.png",
+  "prompt": "Brownies stage 1: a large cream ceramic mixing bowl with smooth shining melted dark chocolate and butter. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/brownies-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 11,
+  "source": "scene-11.png",
+  "prompt": "Brownies stage 2: edit of the 'brownies base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl of melted chocolate now has sugar and two raw egg yolks on top, unmixed. No hands, no utensils, no text."
+ },
+ "cook/brownies-03.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 12,
+  "source": "scene-12.png",
+  "prompt": "Brownies stage 3: edit of the 'brownies base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds very thick dark fudgy brownie batter with chocolate chunks. No hands, no utensils, no text."
+ },
+ "cook/brownies-04.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 35,
+  "source": "scene-35.png",
+  "prompt": "Brownies stage 4: a square metal baking tin lined with baking paper filled with smooth raw dark brownie batter. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/brownies-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-oven",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Brownies: wide cinematic close view INTO a dark hot oven at night, camera level with the rack, the oven interior fills the entire frame edge to edge with no door and no oven front visible. The paper-lined brownie tin exactly as in the 'brownies-05' reference image sits on the rack in the centre, large, about 45 percent of the frame width. Glowing amber light from behind, deep near-black shadows at left and right, shining rails. Photorealistic, sharp. No hands, no text."
+ },
+ "cook/brownies-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-oven3",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Brownies: edit of the 'brownies-05' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the batter is now fully baked into a brownie slab: risen a little higher, matte and dry, lighter brown, with a thin papery crust broken by many clearly visible cracks. No wet or glossy batter anywhere. No hands, no utensils, no text."
+ },
+ "cook/brownies-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 14,
+  "source": "scene-14.png",
+  "prompt": "Brownies stage 7: edit of the 'brownies base 4' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the tin now holds the baked brownie slab with a thin shiny crackled top, cut into nine squares. No hands, no utensils, no text."
+ },
+ "cook/brownies-08.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 37,
+  "source": "scene-37.png",
+  "prompt": "Brownies stage 8: a stack of three thick fudgy chocolate brownies on a cream ceramic plate, crackled tops, gooey centres with melting chocolate chunks. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/burger-01.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 15,
+  "source": "scene-15.png",
+  "prompt": "Burger stage 1: a large cream ceramic mixing bowl with minced chicken, breadcrumbs, finely chopped onion and herbs, unmixed. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/burger-02.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 16,
+  "source": "scene-16.png",
+  "prompt": "Burger stage 2: a wooden chopping board lined with baking paper holding four neat round raw chicken burger patties. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/burger-03.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Burger: take the black cast iron skillet exactly as it is in the 'burger-03' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text."
+ },
+ "cook/burger-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 9,
+  "source": "scene-09.png",
+  "prompt": "Burger: edit of the 'burger-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the CHICKEN patty has been flipped, showing an even light golden brown crust, not dark, not beef. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/burger-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 10,
+  "source": "scene-10.png",
+  "prompt": "Burger: edit of the 'burger-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the CHICKEN patty is cooked light golden brown with one slice of yellow cheddar melting and draping over it, not dark, not beef. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/burger-06.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 18,
+  "source": "scene-18.png",
+  "prompt": "Burger stage 6: a small wooden board with the toasted bottom half of a burger bun topped with a green lettuce leaf and two tomato slices. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/burger-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-fix",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Burger stage 7: edit of the 'Burger base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same bottom bun with lettuce and tomato now also has a golden brown CHICKEN patty (light golden crust, not dark, not beef) with one melted slice of yellow cheddar, red onion rings and pale orange sauce on top, still open without a lid. No hands, no utensils, no text."
+ },
+ "cook/burger-08.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-fix",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Burger stage 8: edit of the 'Burger base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the complete tall burger: glossy sesame bun lid, pale orange sauce, red onion rings, melted yellow cheddar, golden brown CHICKEN patty (light golden crust, not dark, not beef), tomato, lettuce, bottom bun. No hands, no utensils, no text."
+ },
+ "cook/friedrice-01.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-keys2",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Fried rice stage 1: a wooden chopping board with one whole carrot, one whole green capsicum, a few green beans and two spring onions. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/friedrice-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 11,
+  "source": "scene-11.png",
+  "prompt": "Fried rice stage 2: edit of the 'friedrice base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the vegetables are now chopped into neat little piles on the board: orange carrot dice, green capsicum dice, cut beans, sliced spring onion. No hands, no utensils, no text."
+ },
+ "cook/friedrice-03.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio3",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Fried rice: edit of the 'friedrice-03' reference image: pull the camera back a little so the complete wooden handle, to its very end, is inside the frame with empty grey margin around it. Everything else stays identical: same vessel, light, plain grey studio background. No hands, no utensils, no text."
+ },
+ "cook/friedrice-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio5",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Fried rice: edit of the 'friedrice-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the wok now holds only bright, crisp diced vegetables being stir-fried: orange carrot cubes, green beans, green capsicum squares and spring onion. Absolutely NO rice, no grains, no corn, no red pieces. No hands, no utensils, no text."
+ },
+ "cook/friedrice-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio4",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Fried rice: edit of the 'friedrice-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: a big mound of plain white cooked rice has been added on top of the colourful vegetables in the wok. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/friedrice-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio4",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Fried rice: edit of the 'friedrice-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: everything is tossed together: golden soy-tinted fried rice evenly mixed with colourful diced vegetables. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/friedrice-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-keys2",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Fried rice stage 7: a handmade sage green ceramic bowl heaped with a neat dome of golden fried rice with only diced carrot, green beans and green capsicum, no egg, no corn, no peas, no garnish. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/friedrice-08.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 15,
+  "source": "scene-15.png",
+  "prompt": "Fried rice stage 8: edit of the 'friedrice base 7' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same bowl of fried rice now topped with fresh sliced spring onion greens and toasted sesame seeds, chopsticks resting beside it. No hands, no utensils, no text."
+ },
+ "cook/lavacake-01.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Chocolate lava cake: take the steel saucepan with the cream bowl resting on top exactly as it is in the 'lavacake-01' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text."
+ },
+ "cook/lavacake-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 11,
+  "source": "scene-11.png",
+  "prompt": "Chocolate lava cake: edit of the 'lavacake-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the chocolate and butter in the bowl are now completely melted into a smooth shining dark pool. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/lavacake-03.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 23,
+  "source": "scene-23.png",
+  "prompt": "Chocolate lava cake stage 3: a large cream ceramic mixing bowl holding thick pale yellow whisked egg and sugar foam with ribbon trails. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/lavacake-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-2",
+  "scene": 11,
+  "source": "scene-11.png",
+  "prompt": "Chocolate lava cake stage 4: edit of the 'lavacake base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds dark glossy chocolate batter with a last pale streak of egg foam being folded in. No hands, no utensils, no text."
+ },
+ "cook/lavacake-05.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 24,
+  "source": "scene-24.png",
+  "prompt": "Chocolate lava cake stage 5: two small white ramekins side by side filled three quarters with dark glossy raw chocolate batter. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/lavacake-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-oven",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Chocolate lava cake: wide cinematic close view INTO a dark hot oven at night, camera level with the rack, the oven interior fills the entire frame edge to edge with no door and no oven front visible. The two white ramekins exactly as in the 'lavacake-06' reference image sits on the rack in the centre, large, about 45 percent of the frame width. Glowing amber light from behind, deep near-black shadows at left and right, shining rails. Photorealistic, sharp. No hands, no text."
+ },
+ "cook/lavacake-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-oven2",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Chocolate lava cake: edit of the 'lavacake-06' reference image. Keep the identical camera, framing, oven and light. The only change: the cakes in the ramekins are now risen and domed above the rim, matte tops with a soft shiny centre. No hands, no text."
+ },
+ "cook/lavacake-08.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 26,
+  "source": "scene-26.png",
+  "prompt": "Chocolate lava cake stage 8: a cream ceramic plate with one small round chocolate cake turned out in the centre, dusted with icing sugar, a raspberry beside it. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/lavacake-09.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-2",
+  "scene": 13,
+  "source": "scene-13.png",
+  "prompt": "Chocolate lava cake stage 9: edit of the 'lavacake base 8' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same cake is now cut open at the front, with molten shining dark chocolate flowing out onto the plate. No hands, no utensils, no text."
+ },
+ "cook/noodles-01.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 19,
+  "source": "scene-19.png",
+  "prompt": "Masala noodles stage 1: a wooden chopping board with one whole red onion, two whole tomatoes, one green capsicum and two green chillies. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/noodles-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-2",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Masala noodles stage 2: edit of the 'noodles base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the vegetables are now finely chopped into separate piles on the board: red onion, tomato, green capsicum, chilli. No hands, no utensils, no text."
+ },
+ "cook/noodles-03.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 20,
+  "source": "scene-20.png",
+  "prompt": "Masala noodles stage 3: a round hammered copper kadai pan with chopped onion turning golden in oil with cumin seeds. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/noodles-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-2",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Masala noodles stage 4: edit of the 'noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a thick glossy red-orange tomato and onion masala with capsicum pieces and oil at the edges. No hands, no utensils, no text."
+ },
+ "cook/noodles-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-fix",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Masala noodles stage 5: edit of the 'Masala noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan is now full of thin bubbling orange-red spiced tomato broth with small bits of tomato and green capsicum. Only liquid: absolutely NO noodles, NO pasta, NO strands anywhere. No hands, no utensils, no text."
+ },
+ "cook/noodles-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-2",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Masala noodles stage 6: edit of the 'noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: two square blocks of dry curly instant noodles sit half sunk in the bubbling orange-red broth. No hands, no utensils, no text."
+ },
+ "cook/noodles-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-2",
+  "scene": 9,
+  "source": "scene-09.png",
+  "prompt": "Masala noodles stage 7: edit of the 'noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the noodles are now cooked: loose, curly, glossy and coated in thick orange masala with vegetables. No hands, no utensils, no text."
+ },
+ "cook/noodles-08.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 21,
+  "source": "scene-21.png",
+  "prompt": "Masala noodles stage 8: a deep tomato red ceramic bowl filled with glossy saucy masala noodles topped with fresh coriander and a lemon wedge. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pancakes-01.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 9,
+  "source": "scene-09.png",
+  "prompt": "Pancakes stage 1: a large cream ceramic mixing bowl of dry white flour with a hollow in the middle. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pancakes-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Pancakes stage 2: edit of the 'pancakes base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl of flour now has milk poured in and two raw egg yolks and melted butter sitting on top, unmixed. No hands, no utensils, no text."
+ },
+ "cook/pancakes-03.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Pancakes stage 3: edit of the 'pancakes base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds thick pale yellow pancake batter, slightly lumpy, with a ribbon trail on the surface. No hands, no utensils, no text."
+ },
+ "cook/pancakes-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Pancakes: take the black non-stick frying pan exactly as it is in the 'pancakes-04' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text."
+ },
+ "cook/pancakes-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Pancakes: edit of the 'pancakes-04' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the one round pancake keeps exactly its size and position; its surface is now matte and covered in small open bubbles, edges set. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pancakes-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Pancakes: edit of the 'pancakes-04' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the one round pancake keeps exactly its size and position but is flipped, showing an even golden brown top, slightly puffed. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pancakes-07.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 11,
+  "source": "scene-11.png",
+  "prompt": "Pancakes stage 7: a cream ceramic plate with a tall stack of five plain fluffy golden pancakes. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pancakes-08.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 10,
+  "source": "scene-10.png",
+  "prompt": "Pancakes stage 8: edit of the 'pancakes base 7' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same pancake stack now has a melting pat of butter on top, maple syrup running down the sides and halved strawberries around. No hands, no utensils, no text."
+ },
+ "cook/paneer-01.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 12,
+  "source": "scene-12.png",
+  "prompt": "Paneer butter masala: edit of the 'paneer-02' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: instead of cubes there is one whole uncut white block of paneer in the centre of the same board. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/paneer-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Paneer butter masala: take the wooden chopping board with paneer cubes exactly as it is in the 'paneer-02' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text."
+ },
+ "cook/paneer-03.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 32,
+  "source": "scene-32.png",
+  "prompt": "Paneer butter masala stage 3: a round hammered copper kadai pan with melted butter, raw sliced onion, chopped fresh red tomatoes and whole cashews. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/paneer-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Paneer butter masala stage 4: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the onions and tomatoes are now cooked down soft, jammy and deep orange with cashews. No hands, no utensils, no text."
+ },
+ "cook/paneer-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Paneer butter masala stage 5: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a perfectly smooth thick orange tomato gravy with small bubbles. No hands, no utensils, no text."
+ },
+ "cook/paneer-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-fix",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Paneer butter masala stage 6: edit of the 'Paneer butter masala base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a perfectly smooth, deep red-orange glossy tomato gravy with no lumps, spices cooked in and little pools of melted butter at the edges. No hands, no utensils, no text."
+ },
+ "cook/paneer-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 13,
+  "source": "scene-13.png",
+  "prompt": "Paneer butter masala: edit of the 'paneer-05' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the smooth orange gravy is now lighter and creamy with a white swirl of fresh cream on the surface. Only smooth sauce and cream: absolutely NO cubes, NO chunks, NO paneer. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/paneer-08.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 10,
+  "source": "scene-10.png",
+  "prompt": "Paneer butter masala stage 8: edit of the 'paneer base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: white paneer cubes are now nestled in the creamy orange gravy, sprinkled with crushed fenugreek leaves. No hands, no utensils, no text."
+ },
+ "cook/paneer-09.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 33,
+  "source": "scene-33.png",
+  "prompt": "Paneer butter masala stage 9: a small hammered copper serving bowl of creamy orange paneer butter masala with paneer cubes, cream swirl and coriander, with folded butter naan beside it on a plate. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pasta-01.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio3",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-01' reference image: empty the saucepan of all pasta and fill it two thirds with clear, still, plain water. No pasta, no food. Everything else stays identical: same vessel, light, plain grey studio background. No hands, no utensils, no text."
+ },
+ "cook/pasta-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio4",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the water is now at a rolling boil, many big bubbles breaking the surface. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-03.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio4",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the water is boiling and full of dry raw penne, pale yellow, hard and matte, partly sunk. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio4",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-01' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the penne is now cooked: swollen, soft, glossy and lighter in colour, in cloudy starchy simmering water. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-05.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "White sauce pasta stage 5: a round-cornered wooden chopping board in the centre with exactly three whole peeled garlic cloves on it. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pasta-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-0",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "White sauce pasta stage 6: edit of the 'pasta base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the three garlic cloves are now cut into thin slices lying in the same place. No hands, no utensils, no text."
+ },
+ "cook/pasta-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-0",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "White sauce pasta stage 7: edit of the 'pasta base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the garlic is now very finely minced into a small neat heap in the centre of the board. No hands, no utensils, no text."
+ },
+ "cook/pasta-08.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "White sauce pasta: take the black non-stick frying pan exactly as it is in the 'pasta-08' reference image, with the same food in it, and photograph it alone on a perfectly plain, seamless, evenly lit light grey studio background with nothing else in the picture: no stove, no table, no counter, no floor line. Same high three-quarter camera angle and warm light from the left as the reference. The WHOLE object, including the complete handle, is inside the frame with clear empty margin on every side. Photorealistic, razor sharp. No hands, no people, no text."
+ },
+ "cook/pasta-09.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the butter has completely melted into a foaming golden pool with small bits of minced garlic sizzling in it. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-10.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the pan now holds a pale golden bubbling paste of flour cooked in butter with garlic bits. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-11.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the pan is now filled with thin runny white milk sauce, with a few swirls of paste not yet dissolved. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-12.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the pan now holds a thick glossy creamy white cheese sauce with soft folds and melted cheese. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-13.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: a heap of plain cooked penne sits in the middle on top of the thick creamy white sauce, not yet mixed. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-14.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio2",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "White sauce pasta: edit of the 'pasta-08' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the penne is completely coated in creamy white sauce, speckled with oregano and black pepper. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/pasta-15.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "White sauce pasta stage 15: a handmade cream ceramic plate holding a generous mound of creamy white sauce penne, no garnish. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pasta-16.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-0",
+  "scene": 12,
+  "source": "scene-12.png",
+  "prompt": "White sauce pasta stage 16: edit of the 'pasta base 15' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same plate of creamy penne now finished with a snowfall of grated parmesan, fresh basil leaves and cracked black pepper. No hands, no utensils, no text."
+ },
+ "cook/pizza-01.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Margherita pizza stage 1: a large cream ceramic mixing bowl with a mound of white flour and a well of foamy yeast water in the middle. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pizza-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Margherita pizza stage 2: edit of the 'pizza base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the bowl now holds a big smooth puffy risen pizza dough, domed up to the rim. No hands, no utensils, no text."
+ },
+ "cook/pizza-03.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Margherita pizza stage 3: a lightly floured wooden surface with one smooth round ball of pizza dough in the centre. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/pizza-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-fix",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Margherita pizza stage 4: edit of the 'Margherita pizza base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: remove all the red sauce: the same flat round raw pizza base, exactly the same size, position and raised edge, now bare plain pale dough with a little flour. No hands, no utensils, no text."
+ },
+ "cook/pizza-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Margherita pizza stage 5: edit of the 'pizza base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: a wide flat round raw pizza base covered with bright red crushed tomato sauce in a spiral, leaving the edge bare. No hands, no utensils, no text."
+ },
+ "cook/pizza-06.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-1",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Margherita pizza stage 6: edit of the 'pizza base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: a wide flat round raw pizza base with red tomato sauce and torn pieces of fresh white mozzarella on top. No hands, no utensils, no text."
+ },
+ "cook/pizza-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-oven",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Margherita pizza: wide cinematic close view INTO a dark hot oven at night, camera level with the rack, the oven interior fills the entire frame edge to edge with no door and no oven front visible. The raw pizza exactly as in the 'pizza-07' reference image sits on the rack in the centre, large, about 45 percent of the frame width. Glowing amber light from behind, deep near-black shadows at left and right, shining rails. Photorealistic, sharp. No hands, no text."
+ },
+ "cook/pizza-08.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-oven2",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Margherita pizza: edit of the 'pizza-07' reference image. Keep the identical camera, framing, oven and light. The only change: the same pizza is now baked: puffed golden crust with charred blisters, mozzarella melted and bubbling. No hands, no text."
+ },
+ "cook/pizza-09.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Margherita pizza stage 9: a baked margherita pizza on a round wooden board, leopard-spotted crust, melted mozzarella, fresh green basil leaves and a shine of olive oil. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/sandwich-01.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 27,
+  "source": "scene-27.png",
+  "prompt": "Vegetable sandwich stage 1: a wooden chopping board with one whole cucumber, one whole tomato, one red onion and one peeled boiled potato. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/sandwich-02.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Vegetable sandwich stage 2: edit of the 'sandwich base 1' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the vegetables are now cut into thin round slices fanned out in neat rows on the board: cucumber, tomato, onion, potato. No hands, no utensils, no text."
+ },
+ "cook/sandwich-03.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio3",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Vegetable sandwich: edit of the 'sandwich-03' reference image: replace both sandwiches with two plain, completely bare slices of white sandwich bread side by side: no lettuce, no vegetables, no spread. Pull the camera back a little so the whole board is inside the frame with empty grey margin around it. Everything else stays identical: same vessel, light, plain grey studio background. No hands, no utensils, no text."
+ },
+ "cook/sandwich-04.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio4",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Vegetable sandwich: edit of the 'sandwich-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: both bread slices are now spread edge to edge with bright green coriander chutney. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/sandwich-05.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-studio4",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Vegetable sandwich: edit of the 'sandwich-03' reference image. Keep the identical camera, framing, vessel, vessel position and size, background and light. The only change: the left bread slice with green chutney now has layers of potato, cucumber, tomato and onion slices on it, the right slice has only chutney. The whole vessel and handle stay inside the frame. No hands, no utensils, no text."
+ },
+ "cook/sandwich-06.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 29,
+  "source": "scene-29.png",
+  "prompt": "Vegetable sandwich stage 6: a square black ridged grill pan with one closed pale untoasted vegetable sandwich in the centre. Placed in the centre of the STOVE reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "cook/sandwich-07.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-deps-3",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Vegetable sandwich stage 7: edit of the 'sandwich base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the sandwich in the grill pan is now toasted deep golden with dark grill marks. No hands, no utensils, no text."
+ },
+ "cook/sandwich-08.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-keys",
+  "scene": 30,
+  "source": "scene-30.png",
+  "prompt": "Vegetable sandwich stage 8: a cream ceramic plate with the grilled vegetable sandwich cut into two triangles stacked to show colourful layers of cucumber, tomato, potato and green chutney, small bowl of ketchup beside. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+ },
+ "kitchen/night.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-paris",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Cinematic wide photograph-like film still of the kitchen of a small, legendary Paris restaurant at night, seen from the customer side of a long dark polished marble pass that fills the lower quarter of the frame. Three-quarter view, the windows on the left, the range on the right. Deep bottle green tiles, aged brass rails, rows of gleaming copper pans, a black and brass French range with a low blue flame and faint steam, tall arched windows with warm city roofs and a deep blue night sky. Low key lighting, pools of amber light, rich deep shadows, shallow depth of field. Luxurious, calm, expensive. The centre is open and uncluttered. No people, no text, no signs."
+ },
+ "kitchen/room.webp": {
+  "model": "Nano Banana 2.1",
+  "job": "hk-paris",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Cinematic wide photograph-like film still of the kitchen of a small, legendary Paris restaurant at night, seen from the customer side of a long dark polished marble pass that fills the lower quarter of the frame. Straight-on symmetrical view. Deep bottle green tiles, aged brass rails, rows of gleaming copper pans, a black and brass French range with a low blue flame and faint steam, tall arched windows with warm city roofs and a deep blue night sky. Low key lighting, pools of amber light, rich deep shadows, shallow depth of field. Luxurious, calm, expensive. The centre is open and uncluttered. No people, no text, no signs."
+ },
+ "sprites/b-basil.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-butter.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-cheese.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-choc.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-coriander.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-garlic.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-paneer.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-penne.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/b-veg.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 7,
+  "source": "scene-07.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: five loose penne pieces; one cube of butter; a small cluster of minced garlic bits; a pinch of grated white cheese shreds; two single basil leaves; three chunks of dark chocolate; a scattering of diced carrot, beans and capsicum; three white paneer cubes; a few coriander leaves. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/bakingpowder.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/basil.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/beans.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/bread.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/breadcrumbs.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/buns.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/butter.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/capsicum.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/carrot.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/cashews.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/cheddar.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/chilli.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/chillipowder.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/chocolate.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/chutney.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/cocoa.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/coriander.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/cream.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/cucumber.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/cumin.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/eggs.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/fenugreek.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/flour.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/garammasala.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/garlic.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/ginger.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/icingsugar.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/lemon.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/lettuce.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/maple.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/milk.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/mince.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/mozzarella.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/noodles.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/oil.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/onion.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/oregano.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/paneer.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/parmesan.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/penne.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/pepper.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/potato.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 5,
+  "source": "scene-05.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of red-orange chilli powder; a small wooden bowl of cumin seeds; a broken bar of dark chocolate; a small cream bowl of cocoa powder; two slices of white sandwich bread; one cucumber; two peeled boiled potatoes; a small cream bowl of green chutney; a white block of paneer cheese. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/rice.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/salt.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 1,
+  "source": "scene-01.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small pile of dry penne pasta; a block of butter with one slice cut; a small cream bowl of white flour; a cream ceramic jug of milk; three garlic cloves; a wedge of parmesan cheese; a small wooden bowl of salt; a small wooden bowl of black peppercorns; a small wooden bowl of dried oregano. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/sauce.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 4,
+  "source": "scene-04.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of raw minced chicken; a small wooden bowl of breadcrumbs; two sesame burger buns; a green lettuce leaf; three slices of cheddar cheese; a small cream bowl of pink burger sauce; one square block of dry instant noodles; three green chillies; a bunch of fresh coriander. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/sesame.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/soy.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/springonion.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 3,
+  "source": "scene-03.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a cream bowl of cooked white rice; one orange carrot with leaves; one green capsicum; a bunch of green beans; three spring onions; a dark bottle of soy sauce with no label; a piece of ginger root; one red onion; a small wooden bowl of sesame seeds. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/strawberries.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/sugar.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/t-jug.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Asset sheet, 3 columns by 2 rows, six separate kitchen tools with wide empty gaps between them, nothing touching, nothing cropped: a chef's knife seen exactly side-on and horizontal with the cutting edge facing down and wooden handle on the right; a balloon whisk standing vertical with the wires at the bottom; a wooden spoon standing vertical with the bowl at the bottom; a slotted wooden-handled metal spatula standing vertical with the blade at the bottom; a small cream ceramic jug tilted strongly to the left as if pouring, nothing coming out; a copper ladle standing vertical with the cup at the bottom. Stylised photorealistic food-film look, warm soft light. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no text."
+ },
+ "sprites/t-knife.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Asset sheet, 3 columns by 2 rows, six separate kitchen tools with wide empty gaps between them, nothing touching, nothing cropped: a chef's knife seen exactly side-on and horizontal with the cutting edge facing down and wooden handle on the right; a balloon whisk standing vertical with the wires at the bottom; a wooden spoon standing vertical with the bowl at the bottom; a slotted wooden-handled metal spatula standing vertical with the blade at the bottom; a small cream ceramic jug tilted strongly to the left as if pouring, nothing coming out; a copper ladle standing vertical with the cup at the bottom. Stylised photorealistic food-film look, warm soft light. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no text."
+ },
+ "sprites/t-ladle.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Asset sheet, 3 columns by 2 rows, six separate kitchen tools with wide empty gaps between them, nothing touching, nothing cropped: a chef's knife seen exactly side-on and horizontal with the cutting edge facing down and wooden handle on the right; a balloon whisk standing vertical with the wires at the bottom; a wooden spoon standing vertical with the bowl at the bottom; a slotted wooden-handled metal spatula standing vertical with the blade at the bottom; a small cream ceramic jug tilted strongly to the left as if pouring, nothing coming out; a copper ladle standing vertical with the cup at the bottom. Stylised photorealistic food-film look, warm soft light. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no text."
+ },
+ "sprites/t-spatula.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Asset sheet, 3 columns by 2 rows, six separate kitchen tools with wide empty gaps between them, nothing touching, nothing cropped: a chef's knife seen exactly side-on and horizontal with the cutting edge facing down and wooden handle on the right; a balloon whisk standing vertical with the wires at the bottom; a wooden spoon standing vertical with the bowl at the bottom; a slotted wooden-handled metal spatula standing vertical with the blade at the bottom; a small cream ceramic jug tilted strongly to the left as if pouring, nothing coming out; a copper ladle standing vertical with the cup at the bottom. Stylised photorealistic food-film look, warm soft light. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no text."
+ },
+ "sprites/t-spoon.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Asset sheet, 3 columns by 2 rows, six separate kitchen tools with wide empty gaps between them, nothing touching, nothing cropped: a chef's knife seen exactly side-on and horizontal with the cutting edge facing down and wooden handle on the right; a balloon whisk standing vertical with the wires at the bottom; a wooden spoon standing vertical with the bowl at the bottom; a slotted wooden-handled metal spatula standing vertical with the blade at the bottom; a small cream ceramic jug tilted strongly to the left as if pouring, nothing coming out; a copper ladle standing vertical with the cup at the bottom. Stylised photorealistic food-film look, warm soft light. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no text."
+ },
+ "sprites/t-whisk.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 8,
+  "source": "scene-08.png",
+  "prompt": "Asset sheet, 3 columns by 2 rows, six separate kitchen tools with wide empty gaps between them, nothing touching, nothing cropped: a chef's knife seen exactly side-on and horizontal with the cutting edge facing down and wooden handle on the right; a balloon whisk standing vertical with the wires at the bottom; a wooden spoon standing vertical with the bowl at the bottom; a slotted wooden-handled metal spatula standing vertical with the blade at the bottom; a small cream ceramic jug tilted strongly to the left as if pouring, nothing coming out; a copper ladle standing vertical with the cup at the bottom. Stylised photorealistic food-film look, warm soft light. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no text."
+ },
+ "sprites/tomato.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/tomatosauce.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/vanilla.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 6,
+  "source": "scene-06.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: a small wooden bowl of cashew nuts; a small cream ceramic jug of thick cream; a small brown bottle of vanilla extract with no label; a small cream bowl of strawberries; a halved lemon; a small cream bowl of red tomato sauce; a small wooden bowl of brown garam masala powder; a small wooden bowl of dried fenugreek leaves; a small cream bowl of icing sugar. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ },
+ "sprites/yeast.webp": {
+  "model": "Nano Banana 3",
+  "job": "hk-sprites",
+  "scene": 2,
+  "source": "scene-02.png",
+  "prompt": "Asset sheet, 3 by 3 grid, nine separate objects with wide empty gaps between them, nothing touching, nothing cropped: three ripe red tomatoes; one fresh mozzarella ball cut in half; a sprig of fresh basil; an amber bottle of olive oil with cork; a small cream bowl of dry yeast granules; a small wooden bowl of white sugar; two brown eggs; a small cream bowl of white baking powder with a wooden spoon in it; an amber jar of maple syrup. Reading order left to right, top to bottom. Stylised photorealistic food-film look, three-quarter view from above, warm soft light from the upper left. Background is one flat solid pure chroma blue #0000FF, no shadows on the background, no grid lines, no text, no labels."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-keys2",
+  "scenes": [
+   "Margherita pizza stage 7: a raw unbaked pizza with pale soft dough, red sauce and white mozzarella pieces only, absolutely no basil and no green, on the rack. Placed in the centre of the OVEN reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Fried rice stage 1: a wooden chopping board with one whole carrot, one whole green capsicum, a few green beans and two spring onions. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text.",
+   "Fried rice stage 7: a handmade sage green ceramic bowl heaped with a neat dome of golden fried rice with only diced carrot, green beans and green capsicum, no egg, no corn, no peas, no garnish. Placed in the centre of the COUNTER reference set, keeping that exact camera angle, background and light. The food fills about 70 percent of the frame. No hands, no people, no loose utensils, no text."
+  ],
+  "aspect_ratio": "1:1",
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-plates/scene-01.png",
+    "name": "COUNTER"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-plates/scene-02.png",
+    "name": "STOVE"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-plates/scene-03.png",
+    "name": "OVEN"
+   }
+  ],
+  "scene_references": [
+   [
+    "OVEN"
+   ],
+   [
+    "COUNTER"
+   ],
+   [
+    "COUNTER"
+   ]
+  ]
+ }
+}

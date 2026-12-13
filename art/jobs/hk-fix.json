@@ -1,0 +1,65 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-fix",
+  "aspect_ratio": "1:1",
+  "scenes": [
+   "Burger stage 3: edit of the 'Burger base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: swap the patty for a raw MINCED CHICKEN patty: very pale beige-pink, smooth and light like the raw chicken mince of poultry, definitely not red, not beef. Same size, same oil around it. No hands, no utensils, no text.",
+   "Burger stage 7: edit of the 'Burger base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the same bottom bun with lettuce and tomato now also has a golden brown CHICKEN patty (light golden crust, not dark, not beef) with one melted slice of yellow cheddar, red onion rings and pale orange sauce on top, still open without a lid. No hands, no utensils, no text.",
+   "Burger stage 8: edit of the 'Burger base 6' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the complete tall burger: glossy sesame bun lid, pale orange sauce, red onion rings, melted yellow cheddar, golden brown CHICKEN patty (light golden crust, not dark, not beef), tomato, lettuce, bottom bun. No hands, no utensils, no text.",
+   "Masala noodles stage 5: edit of the 'Masala noodles base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan is now full of thin bubbling orange-red spiced tomato broth with small bits of tomato and green capsicum. Only liquid: absolutely NO noodles, NO pasta, NO strands anywhere. No hands, no utensils, no text.",
+   "Pancakes stage 5: edit of the 'Pancakes base 4' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the one round pancake keeps exactly the same small size and position as in the reference; only its surface changes: now matte and covered in small open bubbles, edges set. No hands, no utensils, no text.",
+   "Paneer butter masala stage 6: edit of the 'Paneer butter masala base 3' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: the pan now holds a perfectly smooth, deep red-orange glossy tomato gravy with no lumps, spices cooked in and little pools of melted butter at the edges. No hands, no utensils, no text.",
+   "Margherita pizza stage 4: edit of the 'Margherita pizza base 5' reference image. Keep the identical camera, framing, container, container position and size, background and light. The only change: remove all the red sauce: the same flat round raw pizza base, exactly the same size, position and raised edge, now bare plain pale dough with a little flour. No hands, no utensils, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-17.png",
+    "name": "Burger base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-18.png",
+    "name": "Burger base 6"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-20.png",
+    "name": "Masala noodles base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-10.png",
+    "name": "Pancakes base 4"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-32.png",
+    "name": "Paneer butter masala base 3"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-deps-1/scene-03.png",
+    "name": "Margherita pizza base 5"
+   }
+  ],
+  "scene_references": [
+   [
+    "Burger base 3"
+   ],
+   [
+    "Burger base 6"
+   ],
+   [
+    "Burger base 6"
+   ],
+   [
+    "Masala noodles base 3"
+   ],
+   [
+    "Pancakes base 4"
+   ],
+   [
+    "Paneer butter masala base 3"
+   ],
+   [
+    "Margherita pizza base 5"
+   ]
+  ]
+ }
+}

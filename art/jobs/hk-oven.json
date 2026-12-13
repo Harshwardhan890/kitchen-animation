@@ -1,0 +1,37 @@
+{
+ "tool": "flow_agent_images",
+ "args": {
+  "project": "hk-oven",
+  "aspect_ratio": "16:9",
+  "scenes": [
+   "Margherita pizza: wide cinematic close view INTO a dark hot oven at night, camera level with the rack, the oven interior fills the entire frame edge to edge with no door and no oven front visible. The raw pizza exactly as in the 'pizza-07' reference image sits on the rack in the centre, large, about 45 percent of the frame width. Glowing amber light from behind, deep near-black shadows at left and right, shining rails. Photorealistic, sharp. No hands, no text.",
+   "Chocolate lava cake: wide cinematic close view INTO a dark hot oven at night, camera level with the rack, the oven interior fills the entire frame edge to edge with no door and no oven front visible. The two white ramekins exactly as in the 'lavacake-06' reference image sits on the rack in the centre, large, about 45 percent of the frame width. Glowing amber light from behind, deep near-black shadows at left and right, shining rails. Photorealistic, sharp. No hands, no text.",
+   "Brownies: wide cinematic close view INTO a dark hot oven at night, camera level with the rack, the oven interior fills the entire frame edge to edge with no door and no oven front visible. The paper-lined brownie tin exactly as in the 'brownies-05' reference image sits on the rack in the centre, large, about 45 percent of the frame width. Glowing amber light from behind, deep near-black shadows at left and right, shining rails. Photorealistic, sharp. No hands, no text."
+  ],
+  "references": [
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys2/scene-01.png",
+    "name": "pizza-07"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-25.png",
+    "name": "lavacake-06"
+   },
+   {
+    "image": "/Users/harshwardhan/flow-mcp-out/hk-keys/scene-36.png",
+    "name": "brownies-05"
+   }
+  ],
+  "scene_references": [
+   [
+    "pizza-07"
+   ],
+   [
+    "lavacake-06"
+   ],
+   [
+    "brownies-05"
+   ]
+  ]
+ }
+}
